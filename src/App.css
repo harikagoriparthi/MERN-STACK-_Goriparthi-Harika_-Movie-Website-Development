@@ -1,0 +1,60 @@
+/* General body styling */
+body {
+  background-color: #f8f9fa; /* Light gray background */
+  color: #212529; /* Default text color */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card adjustments */
+.card {
+  border-radius: 0.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Movie card image */
+.movie-card img {
+  height: 300px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+/* Movie title */
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #212529;
+}
+
+/* Search bar and filters */
+form, .filters {
+  margin-bottom: 1rem;
+}
+
+/* Spinner (Loading component) */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Pagination buttons */
+button[disabled] {
+  cursor: not-allowed;
+}
+
+/* Trailer iframe */
+.ratio iframe {
+  border-radius: 0.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .movie-card img {
+    height: 250px;
+  }
+}
